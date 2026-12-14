@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <defs>
+    <linearGradient id="tp-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#2563eb" />
+      <stop offset="100%" stop-color="#0284c7" />
+    </linearGradient>
+    <linearGradient id="plane-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff" />
+      <stop offset="100%" stop-color="#e2e8f0" />
+    </linearGradient>
+  </defs>
+  <!-- Rounded Base -->
+  <rect width="64" height="64" rx="16" fill="url(#tp-grad)" />
+  <!-- Pulse Wave in background -->
+  <path d="M10 36 H18 L22 28 L26 44 L32 20 L37 36 H54" stroke="#93c5fd" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" opacity="0.4" />
+  <!-- Telegram Plane -->
+  <path d="M18 32.5 L46 19 L37 46 L31 37 L41 27 L26 34.5 Z" fill="url(#plane-grad)" filter="drop-shadow(0 2px 4px rgba(0,0,0,0.15))" />
+  <path d="M31 37 L31 44.5 L35 40.5 Z" fill="#bfdbfe" />
+</svg>
